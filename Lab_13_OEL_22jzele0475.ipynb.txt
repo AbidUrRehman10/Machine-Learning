@@ -2967,8 +2967,8 @@
     "In this open-ended project, CityLearn data was converted into a forecasting dataset and modeled using an LSTM neural network. The notebook demonstrates the complete machine learning workflow: data collection, cleaning, exploration, feature engineering, scaling, sequence creation, model training, prediction, and evaluation.\n",
     "\n",
     "## Submitted By\n",
-    "**Student Name:** DANIYAL BASHARAT  \n",
-    "**Registration Number:** 22JZELE0467  \n",
+    "**Student Name:** ABID UR REHMAN  \n",
+    "**Registration Number:** 22JZELE0475  \n",
     "**Course:** Machine Learning Lab  \n",
     "**Supervisor:** Engr. Irshad Ullah  \n",
     "**University:** UET Peshawar - Nowshera Campus\n"
